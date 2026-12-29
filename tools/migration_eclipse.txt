@@ -1,0 +1,24 @@
+# ============================================================
+# ComfyUI Eclipse - Workflow Migration Node Name Mappings
+# Format: Legacy Node Type ID (Find)|Unified Node Type ID (Replace)
+# Lines starting with # are ignored.
+# ============================================================
+
+# --- Eclipse v2/v3 legacy mappings ---
+Smart Model Loader v2 [Eclipse]|Smart Model Loader [Eclipse]
+IO Checkpoint Loader v2 [Eclipse]|IO Checkpoint Loader [Eclipse]
+Smart Folder v2 [Eclipse]|Smart Folder [Eclipse]
+# Sampler-pipe v2.1/v2.2/v2.3 retain their legacy schemas. A name-only
+# replacement would shift connected upscale and seed output indices.
+Smart Sampler Settings v2 [Eclipse]|Smart Sampler Settings [Eclipse]
+Smart Sampler Settings v3 [Eclipse]|Smart Sampler Settings [Eclipse]
+Save Images v2 [Eclipse]|Save Images [Eclipse]
+
+# --- Deprecated Eclipse nodes -> ComfyUI built-ins ---
+# Use the migration tool: it also adapts widgets and sockets.
+# String Multiline remains an active Eclipse node with optional prefix joining.
+# Block Swap has no equivalent.
+Integer [Eclipse]|PrimitiveInt
+Boolean [Eclipse]|PrimitiveBoolean
+String [Eclipse]|PrimitiveString
+Show Text [Eclipse]|PreviewAny

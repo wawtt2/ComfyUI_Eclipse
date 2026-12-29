@@ -1,0 +1,17 @@
+torch
+numpy
+Pillow
+opencv-python
+pilgram
+safetensors
+torchvision
+PyYAML
+aiohttp
+
+# Gemini nodes support
+# google-genai
+
+# Lyric alignment and glyph validation
+stable-ts==2.19.1
+faster-whisper>=1.2.1,<2
+fonttools>=4.0,<5

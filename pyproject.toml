@@ -1,0 +1,29 @@
+[project]
+name = "ComfyUI_Eclipse"
+description = "Comprehensive ComfyUI custom node suite featuring Smart Prompt with wildcards, a pipe ecosystem, universal type converters, image/video utilities, and workflow helpers. V3 API, Nodes 2.0 compatible."
+version = "4.4.28"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch",
+    "numpy",
+    "Pillow",
+    "opencv-python",
+    "pilgram",
+    "safetensors>=0.4,<0.9",
+    "torchvision",
+    "PyYAML",
+    "aiohttp",
+    "SoundCard>=0.4.6,<0.5",
+    "stable-ts==2.19.1",
+    "faster-whisper>=1.2.1,<2",
+    "fonttools>=4.0,<5",
+]
+
+[project.urls]
+Repository = "https://github.com/wawtt2/ComfyUI_Eclipse"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "wawtt2"
+DisplayName = "ComfyUI Eclipse"
+Icon = "https://raw.githubusercontent.com/wawtt2/ComfyUI_Eclipse/refs/heads/main/Readme/icon_eclipse.png"
